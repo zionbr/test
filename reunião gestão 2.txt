@@ -1,0 +1,39 @@
+Novo Processo
+Inverter Referencia cliente com identificação 
+
+Modal processo arquivos
+Adicionar lixeira
+
+
+
+
+Chave de IA por cliente
+
+
+Leitura de arquivos por email
+
+
+>iDENTIFICAÇÃO DO PROCESSO 
+Cliente
+Encomendante ( Se tipo cliente for Trade )
+Representante
+Tipo
+Identificação 
+Modal
+Referencia 
+Descrição
+Usuário que criou 
+
+Campos Adicionais por cliente com configuração na tela de configuração e campos adicionais somente daquele processo
+
+
+>Carga parecido com duimp
+
+> Custos
+Saldo do processo relatório da  ficha financeira
+
+
+
+
+
+
